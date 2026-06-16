@@ -6,9 +6,9 @@ import './About.css';
 
 const info = [
   { icon: <FiUser />, label: 'Name', value: 'Naing Min Htet' },
-  { icon: <FiMapPin />, label: 'Location', value: 'Shwe Pyi Thar, Yangon, Myanmar' },
+  { icon: <FiMapPin />, label: 'Location', value: 'Jakarta, Indonesia' },
   { icon: <FiMail />, label: 'Email', value: 'naingminhtet.dmy97@gmail.com' },
-  { icon: <FiPhone />, label: 'Phone', value: '+959 775 150 650' },
+  { icon: <FiPhone />, label: 'Phone', value: '+959 775 150 650, +6282264684109' },
 ];
 
 export default function About() {

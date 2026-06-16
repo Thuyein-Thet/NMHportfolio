@@ -9,7 +9,7 @@ export default function Footer() {
           <FiCode /> NMH
         </div>
         <p className="footer-copy">
-          Built with <FiHeart className="heart" /> by Naing Min Htet &mdash; Yangon, Myanmar
+          Built with <FiHeart className="heart" /> by Naing Min Htet &mdash; Jakarta, Indonesia
         </p>
         <p className="footer-stack">
           React &bull; Framer Motion &bull; 2024

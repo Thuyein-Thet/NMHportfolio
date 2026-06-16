@@ -46,7 +46,7 @@ export default function Contact() {
                 <div>
                   <p className="cd-label">Phone</p>
                   <a href="tel:+959775150650" className="cd-value">
-                    +959 775 150 650
+                    +959 775 150 650, +6282264684109
                   </a>
                 </div>
               </div>
@@ -55,7 +55,7 @@ export default function Contact() {
                 <span className="cd-icon"><FiMapPin /></span>
                 <div>
                   <p className="cd-label">Location</p>
-                  <p className="cd-value">Shwe Pyi Thar, Yangon, Myanmar</p>
+                  <p className="cd-value">Jakarta, Indonesia</p>
                 </div>
               </div>
 
